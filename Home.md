@@ -1,3 +1,6 @@
-Welcome to the Brew-Machine-MkIV wiki!
+#Brew-Machine-MkIV!
+###Created By Brad Goold
+Project Contributers: Matt Pratt, Warrick Velt
 
-This is my FIRST github repo... Im new to this stuff :-S 
+
+[Brew Machine Blog](http://vjval1974.blogspot.com)
